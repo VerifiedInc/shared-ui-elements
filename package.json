@@ -154,7 +154,7 @@
     "zod": "^4.6.6"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "4.69.3"
+    "@rollup/rollup-linux-x64-gnu": "4.70.2"
   },
   "overrides": {
     "minimatch": "^9.0.7",
